@@ -1,0 +1,26 @@
+{
+  "HomePage": {
+    "title": "Interface de Requête NLP FHIR",
+    "subtitle": "Langage Naturel vers Données de Santé",
+    "enterQuery": "Entrez Votre Requête",
+    "search": "Rechercher FHIR",
+    "processing": "Traitement en cours...",
+    "placeholder": "ex: Montrez-moi tous les patients diabétiques de plus de 50 ans...",
+    "noSuggestions": "Aucune suggestion trouvée",
+    "patientDistribution": "Répartition des Patients",
+    "numberOfPatients": "Nombre de Patients",
+    "averageAge": "Âge Moyen",
+    "patientResults": "Résultats des Patients",
+    "gender": "Genre",
+    "age": "Âge",
+    "diagnoses": "Diagnostics",
+    "noConditions": "Aucune condition trouvée",
+
+    "exampleQueries": {
+      "one": "Montre-moi tous les patients diabétiques de plus de 50 ans",
+      "two": "Trouve les patientes souffrant d’hypertension de moins de 65 ans",
+      "three": "Compte les patients masculins asthmatiques entre 30 et 45 ans",
+      "four": "Récupère les patients atteints de maladies cardiaques"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "HomePage": {
+    "title": "FHIR NLP Query Interface",
+    "subtitle": "Natural Language to Healthcare Data",
+    "enterQuery": "Enter Your Query",
+    "search": "Search FHIR",
+    "processing": "Processing...",
+    "placeholder": "e.g., Show me all diabetic patients over 50...",
+    "noSuggestions": "No suggestions found",
+    "patientDistribution": "Patient Distribution",
+    "numberOfPatients": "Number of Patients",
+    "averageAge": "Average Age",
+    "patientResults": "Patient Results",
+    "gender": "Gender",
+    "age": "Age",
+    "diagnoses": "Diagnoses",
+    "noConditions": "No conditions found",
+
+    "exampleQueries": {
+      "one": "Show me all diabetic patients over 50",
+      "two": "Find female patients with hypertension under 65",
+      "three": "Count male patients with asthma between 30 and 45",
+      "four": "Get patients with heart disease"
+    }
+  }
+}
