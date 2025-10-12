@@ -3,7 +3,7 @@ FHIR results in a user-friendly format.
 
 ## 🚀 Technologies Used
 
-- **Frontend Framework**: React.js
+- **Frontend Framework**: Next.js
 - **Styling**:Tailwind CSS
 - **HTTP Client**: Axios
 - **Build Tool**: Next.js
@@ -22,8 +22,8 @@ Before you begin, ensure you have the following installed:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/okeresamuel/workcity-chat-frontend.git
-cd workcity-chat-frontend
+git clone https://github.com/okeresamuel/OnyeInc_React.git
+cd onyeinc_react
 ```
 
 ### 2. Install dependencies
@@ -43,7 +43,3 @@ The application will open at `http://localhost:3000`
 
 - **Input field with query auto-complete and suggestions**: Get suggestions as you type
 - **A Display of FHIR data using a bar chart and a table**: Get simulated FHIR results in a user-friendly format.
-
-- **User Presence**: See who's online and active
-- **Message History**: Persistent chat history
-- **Responsive Design**: Works seamlessly on desktop and mobile devices
